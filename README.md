@@ -1,6 +1,6 @@
 # Portfolio
 
-Source for my personal site: a single static page in plain HTML and CSS, with no build step or framework.
+Source for my personal site, [amanciomedina.com](https://amanciomedina.com): a single static page in plain HTML and CSS, with no build step or framework.
 
 - `index.html`: content
 - `style.css`: screen styles, plus a print stylesheet that turns the same page into a one-page résumé

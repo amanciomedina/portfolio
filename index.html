@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amancio Medina — Software Developer</title>
+<meta name="description" content="Amancio Medina, software developer in Elmwood Park, NJ. Builds and runs slacknn.com; five years of freelance Java work before that.">
+<meta name="theme-color" content="#0b0b0b">
+<meta property="og:title" content="Amancio Medina — Software Developer">
+<meta property="og:description" content="Developer in Elmwood Park, NJ. Open to work: remote, on-site or relocation.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0b'/%3E%3Ctext x='16' y='21.5' font-family='Arial,sans-serif' font-size='14' font-weight='700' fill='%23ff5b1f' text-anchor='middle'%3EAM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap nav-inner">
+    <a class="nav-name" href="#top">Amancio Medina</a>
+    <span class="nav-clock" aria-hidden="true">Elmwood Park, NJ <span id="clock"></span></span>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="Amancio-Medina-Resume.pdf" download>Résumé</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="hero wrap" id="top">
+    <p class="eyebrow">Software developer <span class="print-only">· Elmwood Park, NJ · Open to remote, on-site or relocation</span></p>
+    <h1>Amancio Medina</h1>
+    <ul class="print-only print-links">
+      <li>amanciohmedina@gmail.com</li>
+      <li>github.com/amanciomedina</li>
+      <li>linkedin.com/in/amancio-medina</li>
+    </ul>
+    <div class="hero-text">
+      <p class="lede">I build and run my own software business, <a href="https://slacknn.com">slacknn.com</a>. The storefront, the licensing system and the automation behind it are all my code.</p>
+      <p class="sub">Before that I freelanced for five years as a Java developer, building gameplay features and in-game stores for multiplayer game servers. <span class="no-print">Open to work: remote, on-site or relocation.</span></p>
+    </div>
+  </header>
+
+  <section class="figures wrap no-print" aria-label="Results">
+    <div class="figure"><p class="num">$100K+</p><p class="cap">in sales through a store I built and run</p></div>
+    <div class="figure"><p class="num">90%</p><p class="cap">less manual work after I automated key delivery and built an AI support bot that guides customers</p></div>
+    <div class="figure"><p class="num">50+</p><p class="cap">Java plugins shipped for freelance clients</p></div>
+  </section>
+
+  <section class="block wrap" id="work" aria-labelledby="work-h">
+    <h2 id="work-h">Selected work</h2>
+    <ol class="projects">
+      <li class="project no-print">
+        <span class="idx">01</span>
+        <div class="p-main">
+          <h3><a href="https://slacknn.com">slacknn.com <span class="arrow" aria-hidden="true">↗</span></a></h3>
+          <p>Online store for digital software, open worldwide around the clock. Custom theme, Stripe and PayPal checkout, and fully automated order fulfillment.</p>
+        </div>
+        <dl class="p-meta">
+          <dt>Role</dt><dd>Founder, sole developer</dd>
+          <dt>Stack</dt><dd>BigCommerce Stencil, JavaScript, HTML/CSS, Stripe, PayPal</dd>
+        </dl>
+      </li>
+      <li class="project">
+        <span class="idx">02</span>
+        <div class="p-main">
+          <h3>License delivery &amp; activation</h3>
+          <p>Issues a unique key at checkout and binds it to one machine by hardware ID, so access is instant and keys can't be shared.</p>
+        </div>
+        <dl class="p-meta">
+          <dt>Role</dt><dd>Built end to end: C++ client, HWID binding, automated key issuance</dd>
+          <dt>Stack</dt><dd>C++, Python</dd>
+        </dl>
+      </li>
+      <li class="project">
+        <span class="idx">03</span>
+        <div class="p-main">
+          <h3><a href="https://github.com/amanciomedina/fraud-guard">Fraud Guard <span class="arrow" aria-hidden="true">↗</span></a></h3>
+          <p>Fraud screening service for Stripe sellers. Listens to payment webhooks in real time, runs a rules engine (disposable emails, missing customer info, high-value orders) plus a risk scorer, and logs every transaction with a 0–1 risk score.</p>
+        </div>
+        <dl class="p-meta">
+          <dt>Role</dt><dd>Wrote it to cut chargebacks on my own store</dd>
+          <dt>Stack</dt><dd>Python, Flask, Gunicorn, Stripe Webhooks, SQLite</dd>
+          <dt>Code</dt><dd><a href="https://github.com/amanciomedina/fraud-guard">github.com/amanciomedina/fraud-guard</a></dd>
+        </dl>
+      </li>
+      <li class="project">
+        <span class="idx">04</span>
+        <div class="p-main">
+          <h3>Minecraft server plugins</h3>
+          <p>50+ plugins for client servers: gameplay mechanics, in-game stores, rank systems and voting rewards, plus performance fixes on legacy code.</p>
+        </div>
+        <dl class="p-meta">
+          <dt>Role</dt><dd>Freelance; scoped and shipped each one with the server owner</dd>
+          <dt>Stack</dt><dd>Java, Bukkit and Spigot APIs</dd>
+        </dl>
+      </li>
+    </ol>
+  </section>
+
+  <section class="block wrap" id="experience" aria-labelledby="exp-h">
+    <h2 id="exp-h">Experience</h2>
+    <div class="jobs">
+      <article class="job">
+        <p class="when"><time datetime="2024-07">2024</time> – now</p>
+        <div>
+          <h3>Founder &amp; Developer, A.M Software Solutions</h3>
+          <p class="meta"><a href="https://slacknn.com">slacknn.com</a> · Elmwood Park, NJ<span class="print-only"> · Jul 2024 – present</span></p>
+          <ul>
+            <li>Built the store on BigCommerce with a custom Stencil theme (HTML, CSS, JavaScript), selling digital products worldwide.</li>
+            <li>Wrote a Windows desktop client in C++ and Python that binds each license to one machine by hardware ID.</li>
+            <li>Automated license key delivery at checkout, cutting manual fulfillment work by about 90%.</li>
+            <li>Built an AI support bot that answers customer questions and walks buyers through setup guides.</li>
+            <li>Integrated Stripe and PayPal payments; manage digital inventory and sales reporting.</li>
+            <li>Handled 5,000+ support requests by live chat and email.</li>
+            <li>Grew revenue past $100K with organic marketing only (SEO and creator partnerships), no paid ads.</li>
+            <li>Built a referral program that pays referrers 10% of each sale, which sharply increased sales.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when"><time datetime="2017">2017</time> – <time datetime="2022">2022</time></p>
+        <div>
+          <h3>Freelance Java Developer</h3>
+          <p class="meta">Self-employed · The Bronx, NY<span class="print-only"> · 2017 – 2022</span></p>
+          <ul>
+            <li>Built 50+ custom plugins for Minecraft servers in Java on the Bukkit and Spigot APIs.</li>
+            <li>Scoped features directly with server owners and shipped them to spec.</li>
+            <li>Refactored legacy code and server-side logic, cutting crashes and lag spikes by up to 60%.</li>
+            <li>Built in-game stores, rank systems and voting rewards that grew clients' donation revenue.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block wrap" id="skills" aria-labelledby="skills-h">
+    <h2 id="skills-h">Skills</h2>
+    <dl class="skills">
+      <div><dt>Languages</dt><dd>Python, Java, C++, JavaScript, HTML/CSS, Swift</dd></div>
+      <div><dt>Backend &amp; cloud</dt><dd>Flask, REST APIs, Firebase, AWS</dd></div>
+      <div><dt>Commerce</dt><dd>BigCommerce (Stencil), Stripe, PayPal, WordPress</dd></div>
+      <div><dt>Tools</dt><dd>Git, VS Code, Cursor, Excel</dd></div>
+      <div><dt>Spoken</dt><dd>English (native), Spanish (bilingual)</dd></div>
+    </dl>
+  </section>
+
+  <section class="block wrap" id="education" aria-labelledby="edu-h">
+    <h2 id="edu-h">Education</h2>
+    <div class="edu">
+      <p><strong>Montclair State University</strong> · Computer Science coursework</p>
+      <p><strong>Microsoft 365 Certified: Fundamentals</strong> · 2025</p>
+    </div>
+  </section>
+
+  <section class="contact wrap no-print" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Contact</h2>
+    <a class="big-mail" href="mailto:amanciohmedina@gmail.com">amanciohmedina@gmail.com</a>
+    <ul class="contact-links">
+      <li><a href="https://github.com/amanciomedina">GitHub <span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://www.linkedin.com/in/amancio-medina">LinkedIn <span aria-hidden="true">↗</span></a></li>
+      <li><a href="Amancio-Medina-Resume.pdf" download>Résumé (PDF)</a></li>
+    </ul>
+  </section>
+</main>
+
+<script>
+  (function () {
+    var el = document.getElementById('clock');
+    if (!el || !window.Intl) return;
+    var fmt = new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' });
+    function tick() { el.textContent = fmt.format(new Date()); }
+    tick();
+    setInterval(tick, 30000);
+  })();
+</script>
+</body>
+</html>
